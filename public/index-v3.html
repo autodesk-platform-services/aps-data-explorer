@@ -233,6 +233,9 @@ query {
             tab.query = `# Task 1 – Pick Hub
 query GetHubs {
   hubBasicInfoAcrossRegions {
+    pagination {
+      cursor
+    }
     results {
       id
       name
